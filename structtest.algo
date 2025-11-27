@@ -1,0 +1,16 @@
+typedef struct product {
+        int price;
+	    int quantity;
+	    string name;
+	    };
+		int main(){
+        product P1;
+        P1.price=200;
+        P1.quantity=4;
+		P1.name=Cartridge;
+		product P2;
+        P2.price=130;
+        P2.quantity=5;
+        P2.name=Angler;
+        return 0;
+		}
